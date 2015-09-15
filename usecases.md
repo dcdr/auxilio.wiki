@@ -2,7 +2,7 @@ These use cases describe how users identify themselves, manage and volunteer for
 
 # General
 
-* (Feature)[Feature]
+* [Feature](Feature)
 * Help System
 * Animations
 * User profile
