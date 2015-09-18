@@ -2,6 +2,7 @@ These use cases describe how users identify themselves, manage and volunteer for
 
 # General
 
+* Search Bar
 * [Feature](Feature)
 * Help System
 * Animations
@@ -19,6 +20,4 @@ These use cases describe how users identify themselves, manage and volunteer for
 * Filter events
 * Reminders
 * Cancel volunteering for an event
-
-# Search Bar
 
