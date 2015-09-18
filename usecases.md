@@ -19,3 +19,6 @@ These use cases describe how users identify themselves, manage and volunteer for
 * Filter events
 * Reminders
 * Cancel volunteering for an event
+
+# Search Bar
+
