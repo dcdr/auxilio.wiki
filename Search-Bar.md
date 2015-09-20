@@ -1,1 +1,0 @@
-Custom search bar that will also suggest key words and suggestions for the user
