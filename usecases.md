@@ -18,6 +18,6 @@ These use cases describe how users identify themselves, manage and volunteer for
 
 * Calendar
 * Filter events
-* Reminders
+* [Reminders](Reminders)
 * Cancel volunteering for an event
 
