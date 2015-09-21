@@ -12,9 +12,13 @@ Preconditions:
 
 Steps:
 1. The volunteer navigates to a profile page.
+
 2. The volunteer selects "EDIT" and is prompted with a text box.
+
 3. The volunteer types his interests and past experience with a 300 word limit.
+
 4. The volunteer clicks save, the biography is saved.
+
 5. Any other operator can navigate to the volunteers page and can view his biography.
  
 
