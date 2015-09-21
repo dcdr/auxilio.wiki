@@ -1,6 +1,7 @@
 # Index by Actor
 ## Any
 * [Log In](login)
+* [dashboard](dashboard)
 
 ## Administrator
 * [Delete account](delete_account)
