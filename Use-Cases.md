@@ -13,6 +13,7 @@
 
 ## Volunteer
 * [Volunteer](volunteer)
+* [Volunteer Cancelation Form](CancelVolunteer)
 * [Volunteer Biography](Volunteer Biography)
 * [Volunteer Calendar](Vol_Calendar)
 * [Multi Piece Event Dropdown](Multi Piece Event Dropdown)
