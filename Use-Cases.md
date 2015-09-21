@@ -8,6 +8,7 @@
 
 ## Organizer
 * [Create event](create_event)
+* [Review list of volunteers](eventvolunteers)
 * [Take photos of event](take_photos)
 
 ## Volunteer
