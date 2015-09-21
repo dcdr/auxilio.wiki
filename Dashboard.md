@@ -9,7 +9,7 @@ Preconditions
 
 Dashboard Aspects
 
-1.Archer symbol
+* Archer symbol
 
 
-2.List of events signed up for and possible events to sign up for
+* List of events signed up for and possible events to sign up for
