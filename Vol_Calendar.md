@@ -15,8 +15,8 @@ Organizer
 * login
 
 ###Steps:
-1) The Volunteer will be confronted with a large Calendar   
-2)  
-3)
+1) The Volunteer will be confronted with a default large Calendar   
+2) The Volunteer will see dates marked with events.  
+3) Events in Green are avalaible 
 ###Extension:
 ###Steps to replace: 
