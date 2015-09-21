@@ -10,7 +10,7 @@ Preconditions: Event creator must have an account in order to add an event.
  
 
 
-Steps: Event organizer must be able to select an add event icon. The user must then place event information such as time, place, day, who is hosting the event, and so on. He or she must then click create event button and the computer must then send out a notification to all members of Auxilio.com 
+Steps: 1.) Event organizer must be able to select an add event icon. 2.) The user must then place event information such as time, place, day, who is hosting the event, and so on. 3.) He or she must then click create event button and the computer must then send out a notification to all members of Auxilio.com 
  
 
 
