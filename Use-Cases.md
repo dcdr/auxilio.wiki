@@ -9,7 +9,7 @@
 ## Organizer
 * [Create event](create_event)
 * [Review list of volunteers](eventvolunteers)
-* [Take photos of event](take_photos)
+* [Take photos of event](Take Photos of an Event)
 
 ## Volunteer
 * [Volunteer](volunteer)
