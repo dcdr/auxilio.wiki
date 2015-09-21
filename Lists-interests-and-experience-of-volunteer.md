@@ -30,7 +30,7 @@ Steps:
 
 Extension: Host of event creating a biography
 
-Steps to replace: 3. 
+   Steps to replace: 3. 
 
 1. The host lists the events he has hosted in 300 words or less.
 
@@ -38,7 +38,7 @@ Steps to replace: 3.
 
 Extension: Volunteer lists events instead of writing about them
 
-Steps to replace 3.
+   Steps to replace 3.
 
 1. The Volunteer is prompted with possible events and can select ones he has worked at.
 
