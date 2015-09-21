@@ -2,6 +2,7 @@
 ## Any
 * [Log In](login)
 * [dashboard](dashboard)
+* [Automatic Assignment](automatic_assignment)
 
 ## Administrator
 * [Delete account](delete_account)
