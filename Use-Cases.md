@@ -12,6 +12,6 @@
 
 ## Volunteer
 * [Volunteer](volunteer)
-* [Volunteer Bio](Lists interests and experience of volunteer)
+* [Volunteer Bio](Volunteer Biography)
 * [Volunteer Calendar](Vol_Calendar)
 * [Multi Piece Event Dropdown](Multi Piece Event Dropdown)
