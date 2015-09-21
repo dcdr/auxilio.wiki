@@ -1,6 +1,10 @@
 Preconditions
 
-Login
+* Login
+
+* Account
+
+* Event signed up for
 
 
 Dashboard Aspects
