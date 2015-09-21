@@ -4,7 +4,7 @@ These use cases describe how users identify themselves, manage and volunteer for
 
 * Search Bar
 * [Feature](Feature)
-* Help System
+* [Help System](Where people apart of auxilio can go to find answers to questions about the program)
 * Animations
 * User profile
 * Dashboard
