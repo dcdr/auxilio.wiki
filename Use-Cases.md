@@ -2,6 +2,7 @@
 ## Any
 * [Log In](login)
 * [Dashboard](Dashboard)
+* [Reminders](Reminders)
 
 ## Administrator
 * [Delete account](delete_account)
