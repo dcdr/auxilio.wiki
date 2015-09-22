@@ -3,6 +3,7 @@
 * [Log In](login)
 * [Dashboard](Dashboard)
 * [Reminders](Reminders)
+* [Help System](find answers to questions about the program)
 
 ## Administrator
 * [Delete account](delete_account)
