@@ -4,6 +4,7 @@
 * [Dashboard](Dashboard)
 * [Reminders](Reminders)
 * [Help System](find answers to questions about the program)
+* [Automatic Assignment](automatic_assignment)
 
 ## Administrator
 * [Delete account](delete_account)
